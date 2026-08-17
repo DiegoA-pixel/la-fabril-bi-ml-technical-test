@@ -1,0 +1,10 @@
+pandas
+numpy
+matplotlib
+openpyxl
+scikit-learn
+joblib
+jupyter
+ipykernel
+langchain-core
+langchain-ollama
